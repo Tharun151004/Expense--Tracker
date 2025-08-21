@@ -21,5 +21,5 @@ A **full-stack web application** to manage and categorize personal expenses, bui
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/Expense-Tracker.git
+   git clone https://github.com/<Tharun151004>/Expense-Tracker.git
 
